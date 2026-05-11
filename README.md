@@ -169,9 +169,3 @@ export ANY_IMAGE_FOCUSED_PROMPT_LIMIT=64
 ```
 
 SAM2 is optional. If it is not installed or configured, the system can still run using bounding-box based perception.
-
-## Notes for GitHub Use
-
-- Do not commit `.env` files, datasets, model weights, generated benchmark reports, overlays, or local virtual environments.
-- Keep large image datasets outside Git and document their expected paths.
-- If publishing demo screenshots, place only selected small assets under a dedicated docs or examples folder.
