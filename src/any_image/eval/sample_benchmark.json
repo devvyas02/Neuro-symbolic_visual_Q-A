@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {
+      "case_id": "clevr_like_count",
+      "image_path": "../../../data/clevr/CLEVR_v1.0/images/train/CLEVR_train_000000.png",
+      "question": "How many cube cylinder are there?",
+      "expected_answer": "4",
+      "prompts": ["sphere", "cube", "cylinder"]
+    },
+    {
+      "case_id": "clevr_like_exist",
+      "image_path": "../../../data/clevr/CLEVR_v1.0/images/train/CLEVR_train_000000.png",
+      "question": "Is there a cube cylinder?",
+      "expected_answer": "yes",
+      "prompts": ["sphere", "cube", "cylinder"]
+    }
+  ]
+}

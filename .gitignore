@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.egg-info/
+dist/
+build/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+venvs/
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+*.token
+
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Datasets and model artifacts
+data/*
+!data/.gitkeep
+models/
+checkpoints/
+weights/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Generated outputs
+outputs/
+reports/
+overlays/
+artifacts/
+*.log
+*_report.json
+*_audit.json
+*_overlay.png
+
+# Project presentation/report artifacts intentionally kept out
+*.pptx
+*.pdf
+*.tex
+*.docx
